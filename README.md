@@ -23,8 +23,8 @@ Glimpse creates simple marks from icons, shapes, text, and images.
 | Target | Link |
 | --- | --- |
 | <img src="docs/assets/icon-web.svg" alt="" width="14"> Web | [`Open`](https://glimpsehosting.vercel.app) |
-| <img src="docs/assets/icon-macos.svg" alt="" width="14"> macOS | [`Download DMG`](https://github.com/bniladridas/glimpse/releases/download/nightly/glimpse-macos-nightly.dmg) |
-| <img src="docs/assets/icon-android.svg" alt="" width="14"> Android | [`Download APK`](https://github.com/bniladridas/glimpse/releases/download/nightly/glimpse-android-nightly.apk) |
+| <img src="docs/assets/icon-macos.svg" alt="" width="14"> macOS | [`Download DMG`](https://github.com/coccinella-labs/glimpse/releases/download/nightly/glimpse-macos-nightly.dmg) |
+| <img src="docs/assets/icon-android.svg" alt="" width="14"> Android | [`Download APK`](https://github.com/coccinella-labs/glimpse/releases/download/nightly/glimpse-android-nightly.apk) |
 
 <br>
 
@@ -44,7 +44,7 @@ Glimpse creates simple marks from icons, shapes, text, and images.
 <br>
 
 <!-- nightly:start -->
-nightly: [2026-06-05](https://github.com/bniladridas/glimpse/releases/tag/nightly) · `b2f8198` · gemini-3.5-flash
+nightly: [2026-06-05](https://github.com/coccinella-labs/glimpse/releases/tag/nightly) · `b2f8198` · gemini-3.5-flash
 note: nightly app builds were refreshed.
 <!-- nightly:end -->
 

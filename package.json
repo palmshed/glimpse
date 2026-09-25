@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "description": "A logo builder and background isolation tool.",
-  "author": "Niladri Das",
+  "author": "Coccinella Labs",
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
